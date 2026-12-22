@@ -1,0 +1,25 @@
+        STUDENT
+           |
+           v
+     MCP INSPECTOR
+       (HOST)
+           |
+           v
+      MCP CLIENT
+           |
+           v
+       MCP SERVER
+           |
+       ----------
+       |        |
+       v        v
+ add_study   view_study
+   _task       _tasks
+       |        |
+       ----------
+           |
+           v
+        RESPONSE
+           |
+           v
+         STUDENT
